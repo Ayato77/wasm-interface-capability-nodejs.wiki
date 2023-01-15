@@ -5,4 +5,4 @@
 
 ## General issues
 - Function without binding like simple `add` can be called in WASM
-- Functions with binding (passing String values, objects, etc.) cause ReferenceError: Cannot access 'memory' before initialization  
+- Calling JS Functions with binding (passing String values, objects, etc.) in WASM causes `ReferenceError: Cannot access 'memory' before initialization`
